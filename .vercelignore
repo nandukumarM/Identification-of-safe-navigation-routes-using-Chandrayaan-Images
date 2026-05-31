@@ -1,0 +1,11 @@
+# Exclude large video files
+*.mp4
+
+# Exclude heavy PDF documentation
+*.pdf
+
+# Exclude Python scripts not needed for frontend
+*.py
+
+# Exclude Windows shortcuts
+*.lnk
